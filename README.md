@@ -2,6 +2,8 @@
 
 An agent that turns a raw building automation alarm queue into a short ranked list of what a controls engineer should actually look at first.
 
+**Live showcase: [addisontech.github.io/bms-alarm-triage-agent](https://addisontech.github.io/bms-alarm-triage-agent/)**, a sample report built from synthetic alarm data.
+
 ## Problem
 
 A building automation system can generate hundreds of alarms a day. Most are nuisance: chattering sensors, alarms that clear on their own, the same condition reported over and over. The ones that matter get buried, so engineers stop reading the queue and real failures get found by an occupant complaint instead of by the data.
