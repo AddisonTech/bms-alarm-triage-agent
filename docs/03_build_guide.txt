@@ -5,7 +5,7 @@ ASCII ONLY
 PROJECT: BMS Alarm Triage Agent
 STUDENT: Addison Smith
 STUDENT ID: addsmi1720
-REPOSITORY: github.com/AddisonTech/bms-alarm-triage-agent
+REPOSITORY: github.com/AddisonTech/bms_alarm_triage_agent
 LICENSE: MIT
 DATE: 2026-08-26
 FROZEN PROJECT DOCUMENT: docs/01_project_statement_frozen.txt (frozen 2026-08-11)

@@ -1,8 +1,8 @@
-# bms-alarm-triage-agent
+# bms_alarm_triage_agent
 
 An agent that turns a raw building automation alarm queue into a short ranked list of what a controls engineer should actually look at first.
 
-**Live showcase: [addisontech.github.io/bms-alarm-triage-agent](https://addisontech.github.io/bms-alarm-triage-agent/)**, a sample report built from synthetic alarm data.
+**Live showcase: [addisontech.github.io/bms_alarm_triage_agent](https://addisontech.github.io/bms_alarm_triage_agent/)**, a sample report built from synthetic alarm data.
 
 ## Problem
 
@@ -108,7 +108,7 @@ is removed before it returns.
 Install it from a release tag:
 
 ```
-pip install "bms-alarm-triage-agent @ git+https://github.com/AddisonTech/bms-alarm-triage-agent@v0.3.1"
+pip install "bms-alarm-triage-agent @ git+https://github.com/AddisonTech/bms_alarm_triage_agent@v0.3.1"
 ```
 
 **Time zones.** Every time the agent keeps is UTC with an explicit offset,

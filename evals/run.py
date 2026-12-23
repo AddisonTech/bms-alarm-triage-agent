@@ -38,7 +38,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 CASES_DIR = REPO_ROOT / "evals" / "cases"
 RESULTS_DIR = REPO_ROOT / "evals" / "results"
 SCORECARD = REPO_ROOT / "src" / "bms_triage_service" / "eval_scorecard.json"
-SHOWCASE_EVALS = "https://addisontech.github.io/bms-alarm-triage-agent/#evals"
+SHOWCASE_EVALS = "https://addisontech.github.io/bms_alarm_triage_agent/#evals"
 DEFAULT_BUDGET_USD = 1.00
 NOT_RUN = "not run"
 

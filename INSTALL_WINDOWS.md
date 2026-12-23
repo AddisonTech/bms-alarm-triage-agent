@@ -58,8 +58,8 @@ somewhere else, but remember where you put it.
 
 ```powershell
 cd $HOME
-git clone https://github.com/AddisonTech/bms-alarm-triage-agent.git
-cd bms-alarm-triage-agent
+git clone https://github.com/AddisonTech/bms_alarm_triage_agent.git
+cd bms_alarm_triage_agent
 ```
 
 You are now in the project folder. **Every remaining command in this
@@ -67,7 +67,7 @@ document assumes you are in this folder.** If you close PowerShell and
 come back later, get back here with:
 
 ```powershell
-cd $HOME\bms-alarm-triage-agent
+cd $HOME\bms_alarm_triage_agent
 ```
 
 ## Step 4 - Create the virtual environment
@@ -159,7 +159,7 @@ winget install --id Ollama.Ollama --exact --source winget
 folder:
 
 ```powershell
-cd $HOME\bms-alarm-triage-agent
+cd $HOME\bms_alarm_triage_agent
 ollama --version
 ```
 
@@ -268,7 +268,7 @@ was used:
 | `winget : The term 'winget' is not recognized` | Your Windows is too old or App Installer is missing. Install "App Installer" from the Microsoft Store, then retry. |
 | `Activate.ps1 cannot be loaded because running scripts is disabled` | Expected. Do not activate. Use `.venv\Scripts\python.exe` instead, as in Step 5. |
 | `pip install` fails with a compiler or "Microsoft Visual C++" error | Rare here, since no dependency needs compiling. Check you are on Python 3.12 and not 3.13 or newer. |
-| `pip install` fails with `OSError: [Errno 2] No such file or directory` naming a very long path under `.venv\Lib\site-packages` | The project folder is nested too deep. Windows refuses paths over 260 characters and one dependency has long filenames. Move the project nearer the drive root -- `C:\Users\<you>\bms-alarm-triage-agent` as in Step 3 is short enough -- delete `.venv`, and redo Steps 4 and 6. |
+| `pip install` fails with `OSError: [Errno 2] No such file or directory` naming a very long path under `.venv\Lib\site-packages` | The project folder is nested too deep. Windows refuses paths over 260 characters and one dependency has long filenames. Move the project nearer the drive root -- `C:\Users\<you>\bms_alarm_triage_agent` as in Step 3 is short enough -- delete `.venv`, and redo Steps 4 and 6. |
 | Tests fail at Step 7 | Something is wrong with the install, not the project. Delete the `.venv` folder and redo Steps 4, 6, and 7. |
 | `ollama : The term 'ollama' is not recognized` | You did not open a new PowerShell window after installing Ollama. |
 | Demo says `recorded response` but you want live text | Ollama is not running. Start it with the Step 10 command, then run the demo again. |
@@ -279,9 +279,9 @@ was used:
 
 | What | Where |
 |---|---|
-| The project | `C:\Users\<you>\bms-alarm-triage-agent` |
-| Python packages for it | `...\bms-alarm-triage-agent\.venv` |
+| The project | `C:\Users\<you>\bms_alarm_triage_agent` |
+| Python packages for it | `...\bms_alarm_triage_agent\.venv` |
 | The language model | `C:\Users\<you>\.ollama\models` |
 | Ollama itself | `C:\Users\<you>\AppData\Local\Programs\Ollama` |
-| Thresholds and the model name | `...\bms-alarm-triage-agent\config\triage.json` |
+| Thresholds and the model name | `...\bms_alarm_triage_agent\config\triage.json` |
 | How to run the demo | `DEMO.md` in the project folder |

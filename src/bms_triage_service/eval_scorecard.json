@@ -1,6 +1,6 @@
 {
  "about": "Pass rates of the write-up eval suite (evals/ in the agent repository), per writer. The cases are synthetic.",
- "showcase": "https://addisontech.github.io/bms-alarm-triage-agent/#evals",
+ "showcase": "https://addisontech.github.io/bms_alarm_triage_agent/#evals",
  "graders": {
   "grounding": "Every point name, number and time on a card has to be in the evidence the writer was given. Anything invented, converted or carried in from elsewhere fails.",
   "root_cause": "The write-up names the right cause, says what is wrong with it from the evidence, and never turns a consequence into the cause. With no cause in the evidence, it names none.",
